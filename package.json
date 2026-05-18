@@ -1,0 +1,8 @@
+{
+    "name": "final-major-cs2",
+    "version": "3.0.0",
+    "description": "Simulación de una final competitiva de Counter-Strike 2",
+    "wollokVersion": "4.0.0",
+    "author": "Cintia Gabriela Miranda",
+    "license": "ISC"
+}
